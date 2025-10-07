@@ -140,7 +140,7 @@ class Pedido {
       }));
     }
 
-    yield 'Preparando ${bebidas.length} bebidas en paralelo...';
+    yield 'Preparando ${bebidas.length} bebidas ...';
     print('-----------------------------------------');
 
     await for (var resultado in Stream.fromFutures(tareas)) {
